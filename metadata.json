@@ -1,0 +1,8 @@
+{
+  "name": "SmartShetkari - Farmer's Digital Companion",
+  "description": "A smart agricultural advisor that suggests optimal crops, pesticides, and market insights based on season, location, and soil characteristics.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
